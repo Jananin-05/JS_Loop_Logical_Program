@@ -1,0 +1,20 @@
+<script>
+    for(let i=1; i<=100; i++){
+        let a=i;
+        let b=a;
+        let rev=0;
+
+        while(a>0){
+            rem=a%10;
+            rev=rev*10+rem;
+            a=parseInt(a/10);
+        }
+
+        if(rev==b){
+            document.write(b + " is a Palindrome Number <br>")
+        }
+        else{
+            document.write(b + " is not a Palindrome Number <br>")
+        }
+    }
+</script>

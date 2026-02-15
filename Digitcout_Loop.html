@@ -1,0 +1,15 @@
+<script>
+    document.write("The count of the digit from 1 to 100 is <br>")
+    for(let i=1; i<=100; i++){
+        let n=i;
+        let count=0;
+
+        while(n>0){
+            rem=n%10;
+            n=parseInt(n/10);
+            count++;
+        }
+        
+        document.write(count +"<br>");
+}
+</script>
